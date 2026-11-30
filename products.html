@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de productos de Dlicia Pastelería">
+    <title>Productos - Dlicia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/fontawesome.min.css">
+    <link rel="icon" type="image/x-icon" href="./img/logo.ico">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="img/logo.ico" alt="Logo de Dlicia Pastelería" width="125">
+                    </a>
+                </div>
+                <nav aria-label="Navegación principal">
+                    <ul id="MenuItems">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="products.html" aria-current="page">Productos</a></li>
+                        <li><a href="index.html#nosotros">Sobre Nosotros</a></li>
+                        <li><a href="index.html#contacto">Contáctanos</a></li>
+                        <li><a href="account.html">Mi Cuenta</a></li>
+                    </ul>
+                </nav>
+                <a href="cart.html" aria-label="Ver carrito de compras">
+                    <img src="./img/carrito.png" alt="Carrito de compras" width="30" height="30">
+                </a>
+                <img src="./img/menu.png" class="menu-icon" alt="Abrir menú" onclick="menutoggle()">
+            </div>
+        </div>
+    </header>
+
+    <main class="small-container">
+        <div class="row row-2">
+            <h2 class="title-2">Todos Nuestros Productos</h2>
+        </div>
+
+        <section class="row" aria-label="Listado de productos">
+            <article class="col-4">
+                <img src="./img/Alfajores.jfif" class="product-img" alt="Alfajores de maicena">
+                <h3>Alfajores de Maicena</h3>
+                <p class="product-price">S/40.00</p>
+            </article>
+            <article class="col-4">
+                <img src="./img/eempanada1.jfif" class="product-img" alt="Empanada de pollo">
+                <h3>Empanada de Pollo</h3>
+                <p class="product-price">S/10.00</p>
+            </article>
+            <article class="col-4">
+                <img src="./img/empanada2.jfif" class="product-img" alt="Empanada de carne">
+                <h3>Empanada de Carne</h3>
+                <p class="product-price">S/20.00</p>
+            </article>
+            <article class="col-4">
+                <img src="./img/empanada3.jfif" class="product-img" alt="Empanada de dulce">
+                <h3>Empanada de Dulce</h3>
+                <p class="product-price">S/30.00</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacto">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1" id="nosotros">
+                    <h3>Sobre Nosotros</h3>
+                    <p class="footer-text">Ofrecemos productos naturales sin preservantes ni colorantes, de calidad constante,
+                       innovando y satisfaciendo las necesidades de nuestros clientes. Comprometidos con la salud
+                       y bienestar de nuestros consumidores además de ser reconocidos a nivel regional.</p>
+                    <h4>Nuestros Valores</h4>
+                    <ul class="footer-values">
+                        <li>Calidad constante</li>
+                        <li>Innovación</li>
+                        <li>Compromiso con la salud</li>
+                    </ul>
+                </div>
+                <div class="footer-col-2">
+                    <img src="./img/logo.ico" alt="Logo de Dlicia Pastelería">
+                    <p class="footer-text">Elaboramos pasteles, bocaditos y tortas de todo tipo sin conservantes ni preservantes.
+                    Envíos a todo Huancayo.</p>
+                    <h5 class="footer-mini">Envíos a todo Huancayo</h5>
+                </div>
+                <div class="footer-col-3">
+                    <h3>Enlaces de Interés</h3>
+                    <ul>
+                        <li><a href="https://facebook.com/Dlicia" target="_blank" rel="noopener noreferrer">Facebook: Dlicia</a></li>
+                        <li><a href="https://wa.me/51966530010" target="_blank" rel="noopener noreferrer">WhatsApp: 966 530 010</a></li>
+                        <li><a href="mailto:ramruizj@gmail.com">Correo: ramruizj@gmail.com</a></li>
+                        <li><a href="https://instagram.com/Dlicia" target="_blank" rel="noopener noreferrer">Instagram: Dlicia</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <h6 class="copy">@Copyright 2022 - Dlicia Pastelería</h6>
+        </div>
+    </footer>
+
+    <script>
+        var MenuItems = document.getElementById("MenuItems");
+        MenuItems.style.maxHeight = "0px";
+        function menutoggle() {
+            if (MenuItems.style.maxHeight === "0px") {
+                MenuItems.style.maxHeight = "200px";
+            } else {
+                MenuItems.style.maxHeight = "0px";
+            }
+        }
+    </script>
+    <script src="./main.js"></script>
+</body>
+</html>

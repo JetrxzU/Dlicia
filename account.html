@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Inicia sesión o regístrate en Dlicia Pastelería">
+    <title>Mi Cuenta - Dlicia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/fontawesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="icon" type="image/x-icon" href="./img/logo.ico">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="img/logo.ico" alt="Logo de Dlicia Pastelería" width="125">
+                    </a>
+                </div>
+                <nav aria-label="Navegación principal">
+                    <ul id="MenuItems">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="products.html">Productos</a></li>
+                        <li><a href="index.html#nosotros">Sobre Nosotros</a></li>
+                        <li><a href="index.html#contacto">Contáctanos</a></li>
+                        <li><a href="account.html" aria-current="page">Mi Cuenta</a></li>
+                    </ul>
+                </nav>
+                <a href="cart.html" aria-label="Ver carrito de compras">
+                    <img src="./img/carrito.png" alt="Carrito de compras" width="30" height="30">
+                </a>
+                <img src="./img/menu.png" class="menu-icon" alt="Abrir menú" onclick="menutoggle()">
+            </div>
+        </div>
+    </header>
+
+    <main class="account-page">
+        <div class="container">
+            <div class="row">
+                <div class="col-2">
+                    <img src="./img/descargar.png" alt="Pastel de Dlicia" width="100%">
+                </div>
+                <div class="col-2">
+                    <div class="form-container">
+                        <div class="form-btn">
+                            <span onclick="login()" role="button" tabindex="0">Login</span>
+                            <span onclick="register()" role="button" tabindex="0">Registro</span>
+                            <hr id="Indicator">
+                        </div>
+
+                        <!-- Formulario Login -->
+                        <form id="LoginForm" action="#" method="post" novalidate>
+                            <label for="login-user" class="sr-only">Usuario</label>
+                            <input type="text" id="login-user" name="usuario" placeholder="Usuario" required autocomplete="username">
+
+                            <label for="login-pass" class="sr-only">Contraseña</label>
+                            <input type="password" id="login-pass" name="password" placeholder="Contraseña" required autocomplete="current-password">
+
+                            <button type="submit" class="btn">Login</button>
+                            <a href="#" class="link-forgot">¿Olvidaste tu Contraseña?</a>
+                        </form>
+
+                        <!-- Formulario Registro -->
+                        <form id="RegForm" action="#" method="post" novalidate>
+                            <label for="reg-user" class="sr-only">Usuario</label>
+                            <input type="text" id="reg-user" name="usuario" placeholder="Usuario" required autocomplete="username">
+
+                            <label for="reg-email" class="sr-only">Correo</label>
+                            <input type="email" id="reg-email" name="email" placeholder="Correo" required autocomplete="email">
+
+                            <label for="reg-pass" class="sr-only">Contraseña</label>
+                            <input type="password" id="reg-pass" name="password" placeholder="Contraseña" required autocomplete="new-password">
+
+                            <button type="submit" class="btn">Registro</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" id="contacto">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1" id="nosotros">
+                    <h3>Sobre Nosotros</h3>
+                    <p class="footer-text">Ofrecemos productos naturales sin preservantes ni colorantes, de calidad constante,
+                       innovando y satisfaciendo las necesidades de nuestros clientes. Comprometidos con la salud
+                       y bienestar de nuestros consumidores además de ser reconocidos a nivel regional.</p>
+                    <h4>Nuestros Valores</h4>
+                    <ul class="footer-values">
+                        <li>Calidad constante</li>
+                        <li>Innovación</li>
+                        <li>Compromiso con la salud</li>
+                    </ul>
+                </div>
+                <div class="footer-col-2">
+                    <img src="./img/logo.ico" alt="Logo de Dlicia Pastelería">
+                    <p class="footer-text">Elaboramos pasteles, bocaditos y tortas de todo tipo sin conservantes ni preservantes.
+                    Envíos a todo Huancayo.</p>
+                    <h5 class="footer-mini">Envíos a todo Huancayo</h5>
+                </div>
+                <div class="footer-col-3">
+                    <h3>Enlaces de Interés</h3>
+                    <ul>
+                        <li><a href="https://facebook.com/Dlicia" target="_blank" rel="noopener noreferrer">Facebook: Dlicia</a></li>
+                        <li><a href="https://wa.me/51966530010" target="_blank" rel="noopener noreferrer">WhatsApp: 966 530 010</a></li>
+                        <li><a href="mailto:ramruizj@gmail.com">Correo: ramruizj@gmail.com</a></li>
+                        <li><a href="https://instagram.com/Dlicia" target="_blank" rel="noopener noreferrer">Instagram: Dlicia</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <h6 class="copy">@Copyright 2022 - Dlicia Pastelería</h6>
+        </div>
+    </footer>
+
+    <script>
+        var MenuItems = document.getElementById("MenuItems");
+        MenuItems.style.maxHeight = "0px";
+        function menutoggle() {
+            if (MenuItems.style.maxHeight === "0px") {
+                MenuItems.style.maxHeight = "200px";
+            } else {
+                MenuItems.style.maxHeight = "0px";
+            }
+        }
+    </script>
+
+    <!-- JS toggle login/registro -->
+    <script>
+        var LoginForm = document.getElementById("LoginForm");
+        var RegForm = document.getElementById("RegForm");
+        var Indicator = document.getElementById("Indicator");
+
+        function register() {
+            RegForm.style.transform = "translateX(0px)";
+            LoginForm.style.transform = "translateX(0px)";
+            Indicator.style.transform = "translateX(100px)";
+        }
+        function login() {
+            RegForm.style.transform = "translateX(300px)";
+            LoginForm.style.transform = "translateX(300px)";
+            Indicator.style.transform = "translateX(0px)";
+        }
+    </script>
+</body>
+</html>
