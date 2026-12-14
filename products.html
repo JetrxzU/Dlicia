@@ -46,25 +46,33 @@
         </div>
 
         <section class="row" aria-label="Listado de productos">
-            <article class="col-4">
-                <img src="./img/Alfajores.jfif" class="product-img" alt="Alfajores de maicena">
-                <h3>Alfajores de Maicena</h3>
-                <p class="product-price">S/40.00</p>
+            <article class="col-4" data-product-id="1">
+                <a href="product-detail.html?id=1" class="product-link">
+                    <img src="./img/Alfajores.jfif" class="product-img" alt="Alfajores de maicena">
+                    <h3>Alfajores de Maicena</h3>
+                    <p class="product-price">S/40.00</p>
+                </a>
             </article>
-            <article class="col-4">
-                <img src="./img/eempanada1.jfif" class="product-img" alt="Empanada de pollo">
-                <h3>Empanada de Pollo</h3>
-                <p class="product-price">S/10.00</p>
+            <article class="col-4" data-product-id="2">
+                <a href="product-detail.html?id=2" class="product-link">
+                    <img src="./img/empanada1.jfif" class="product-img" alt="Empanada de pollo">
+                    <h3>Empanada de Pollo</h3>
+                    <p class="product-price">S/10.00</p>
+                </a>
             </article>
-            <article class="col-4">
-                <img src="./img/empanada2.jfif" class="product-img" alt="Empanada de carne">
-                <h3>Empanada de Carne</h3>
-                <p class="product-price">S/20.00</p>
+            <article class="col-4" data-product-id="3">
+                <a href="product-detail.html?id=3" class="product-link">
+                    <img src="./img/empanada2.jfif" class="product-img" alt="Empanada de carne">
+                    <h3>Empanada de Carne</h3>
+                    <p class="product-price">S/20.00</p>
+                </a>
             </article>
-            <article class="col-4">
-                <img src="./img/empanada3.jfif" class="product-img" alt="Empanada de dulce">
-                <h3>Empanada de Dulce</h3>
-                <p class="product-price">S/30.00</p>
+            <article class="col-4" data-product-id="4">
+                <a href="product-detail.html?id=4" class="product-link">
+                    <img src="./img/empanada3.jfif" class="product-img" alt="Empanada de dulce">
+                    <h3>Empanada de Dulce</h3>
+                    <p class="product-price">S/30.00</p>
+                </a>
             </article>
         </section>
     </main>
@@ -105,17 +113,6 @@
         </div>
     </footer>
 
-    <script>
-        var MenuItems = document.getElementById("MenuItems");
-        MenuItems.style.maxHeight = "0px";
-        function menutoggle() {
-            if (MenuItems.style.maxHeight === "0px") {
-                MenuItems.style.maxHeight = "200px";
-            } else {
-                MenuItems.style.maxHeight = "0px";
-            }
-        }
-    </script>
     <script src="./main.js"></script>
 </body>
 </html>

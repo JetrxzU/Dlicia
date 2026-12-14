@@ -48,9 +48,9 @@
                 </div>
                 <div class="col-2">
                     <div class="form-container">
-                        <div class="form-btn">
-                            <span onclick="login()" role="button" tabindex="0">Login</span>
-                            <span onclick="register()" role="button" tabindex="0">Registro</span>
+                        <div class="form-btn" role="tablist" aria-label="Cambiar entre inicio de sesión y registro">
+                            <button type="button" id="btn-tab-login" role="tab" aria-selected="true">Login</button>
+                            <button type="button" id="btn-tab-register" role="tab" aria-selected="false">Registro</button>
                             <hr id="Indicator">
                         </div>
 
@@ -120,35 +120,5 @@
             <h6 class="copy">@Copyright 2022 - Dlicia Pastelería</h6>
         </div>
     </footer>
-
-    <script>
-        var MenuItems = document.getElementById("MenuItems");
-        MenuItems.style.maxHeight = "0px";
-        function menutoggle() {
-            if (MenuItems.style.maxHeight === "0px") {
-                MenuItems.style.maxHeight = "200px";
-            } else {
-                MenuItems.style.maxHeight = "0px";
-            }
-        }
-    </script>
-
-    <!-- JS toggle login/registro -->
-    <script>
-        var LoginForm = document.getElementById("LoginForm");
-        var RegForm = document.getElementById("RegForm");
-        var Indicator = document.getElementById("Indicator");
-
-        function register() {
-            RegForm.style.transform = "translateX(0px)";
-            LoginForm.style.transform = "translateX(0px)";
-            Indicator.style.transform = "translateX(100px)";
-        }
-        function login() {
-            RegForm.style.transform = "translateX(300px)";
-            LoginForm.style.transform = "translateX(300px)";
-            Indicator.style.transform = "translateX(0px)";
-        }
-    </script>
 </body>
 </html>

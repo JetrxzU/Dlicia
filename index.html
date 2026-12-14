@@ -77,25 +77,33 @@
         <section aria-labelledby="productos">
             <h2 id="productos" class="title">Productos Destacados</h2>
             <div class="row">
-                <article class="col-4">
-                    <img src="./img/Alfajores.jfif" alt="Alfajores de maicena" class="product-img">
-                    <h3>Alfajores de Maicena</h3>
-                    <p class="product-price">S/40.00</p>
+                <article class="col-4" data-product-id="1">
+                    <a href="product-detail.html?id=1" class="product-link">
+                        <img src="./img/Alfajores.jfif" alt="Alfajores de maicena" class="product-img">
+                        <h3>Alfajores de Maicena</h3>
+                        <p class="product-price">S/40.00</p>
+                    </a>
                 </article>
-                <article class="col-4">
-                    <img src="./img/eempanada1.jfif" alt="Empanada de pollo" class="product-img">
-                    <h3>Empanada de Pollo</h3>
-                    <p class="product-price">S/40.00</p>
+                <article class="col-4" data-product-id="2">
+                    <a href="product-detail.html?id=2" class="product-link">
+                        <img src="./img/empanada1.jfif" alt="Empanada de pollo" class="product-img">
+                        <h3>Empanada de Pollo</h3>
+                        <p class="product-price">S/10.00</p>
+                    </a>
                 </article>
-                <article class="col-4">
-                    <img src="./img/empanada2.jfif" alt="Empanada de carne" class="product-img">
-                    <h3>Empanada de Carne</h3>
-                    <p class="product-price">S/40.00</p>
+                <article class="col-4" data-product-id="3">
+                    <a href="product-detail.html?id=3" class="product-img">
+                        <img src="./img/empanada2.jfif" alt="Empanada de carne" class="product-img">
+                        <h3>Empanada de Carne</h3>
+                        <p class="product-price">S/20.00</p>
+                    </a>
                 </article>
-                <article class="col-4">
-                    <img src="./img/empanada3.jfif" alt="Empanada de dulce" class="product-img">
-                    <h3>Empanada de Dulce</h3>
-                    <p class="product-price">S/40.00</p>
+                <article class="col-4" data-product-id="4">
+                    <a href="product-detail.html?id=4" class="product-link">
+                        <img src="./img/empanada3.jfif" alt="Empanada de dulce" class="product-img">
+                        <h3>Empanada de Dulce</h3>
+                        <p class="product-price">S/30.00</p>
+                    </a>
                 </article>
             </div>
         </section>
@@ -172,18 +180,6 @@
             <h6 class="copy">@Copyright 2022 - Dlicia Pastelería</h6>
         </div>
     </footer>
-
-    <script>
-        var MenuItems = document.getElementById("MenuItems");
-        MenuItems.style.maxHeight = "0px";
-        function menutoggle() {
-            if (MenuItems.style.maxHeight === "0px") {
-                MenuItems.style.maxHeight = "200px";
-            } else {
-                MenuItems.style.maxHeight = "0px";
-            }
-        }
-    </script>
     <script src="./main.js"></script>
 </body>
 </html>
